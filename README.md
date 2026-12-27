@@ -44,21 +44,22 @@ Here are some ideas to get you started, along with examples of information you m
 Remember that every idea will also include the existing User schema.
 
 Come up with three potential project ideas:
+3 projects that took my attention:-
 
-- Idea 1:
-- Idea 2:
-- Idea 3:
+- Idea 1: **Fitness Tracker:** Workouts and exercises.
+- Idea 2: **Restaurant Discovery:** Restaurants and reviews.
+- Idea 3: **Study Planner:** Courses and study sessions
 
 ## 2. Choose a Project
 
 **What is your application about?**
-
+- For now, my application is about "fitness tracker".
 
 **Who would use your application?**
-
+- In general, anyone who is thinking to improve his health. But especially, for those who are training or will start to train and wants to have or manage a workout plan.
 
 **What problem does your application solve, or what does it help users accomplish?**
-
+- When someone wants to start training, there are many workouts in his mind, so he dosent know which workout to start and for how many minutes. Also, later when he wants to progressive overload he must see his previous training weight, sets, and reps so he can increase the intensity of his workout to improve continuously.
 
 **What are three things users should be able to do in your application?**
 
