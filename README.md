@@ -63,9 +63,9 @@ Come up with three potential project ideas:
 
 **What are three things users should be able to do in your application?**
 
--
--
--
+- Users can create a new workout template to add their exercises in it.
+- Users can edit these workout templates.
+- Users can ask questions on these workout that are inside the workout templates.
 
 ## 3. Brainstorm Your Data
 
@@ -108,7 +108,7 @@ Mongoose allows us to limit the accepted values of a String or Number field usin
 
 You don't need to know how to write an `enum` yet. Just consider whether any of your fields should have a limited set of possible values.
 
-### Your First Additional Schema
+### Your First Additional Schema (For the templates)
 
 **What details do you need to store?**
 
@@ -120,23 +120,25 @@ For example:
 - price — Number
 - isAvailable — Boolean
 
-Your fields:
+Your fields: (For the templates)
 
--
--
--
--
--
+- Title: String
+- Description: String
+- Owner: objectId referencing the user schema
 
-### Your Second Additional Schema
+### Your Second Additional Schema (For the exercises(which will be embedded inside templates schema))
 
-**What details do you need to store?**
+- Name: String
+- Image: String
+- Weight: Number
+- Sets: Number
+- Reps: Number
+- Owner: objectId referencing the user schema
 
--
--
--
--
--
+### Your Third Additional Schema (For the questions(which will be embedded inside templates schema))
+
+- Text: String
+- Author: objectId referencing the user schema
 
 ## 4. Think About Your User Schema 
 
@@ -158,7 +160,7 @@ Keep the existing username and password fields, but feel free to add more!
 
 **What additional information, if any, would you like to store about your users? (Put NONE if you don't want to change the User schema at all)**
 
--
+- NONE
 
 ### User Roles (Optional)
 
@@ -196,11 +198,14 @@ These relationships allowed us to identify which user a particular piece of data
 Your application must also have at least one relationship between an additional schema and the User schema.
 
 **Which of your schemas will be related to the User schema?**
-
+- The templates, workouts, and questions schemas.
 
 **Describe the relationship in a sentence.**
 
 For example: Each maintenance request belongs to the user who submitted it.
+- Each user will own only one template. and vice-versa.
+- Each template will own many exercises, but each exercise will be owned by only one template.
+- Each template will 
 
 
 ## 6. Think About Functionality and Permissions
@@ -213,7 +218,7 @@ Your application must have full CRUD functionality for at least one of your addi
 - **Delete:** Remove existing data.
 
 **Which model will have full CRUD functionality?**
-
+- The templates model
 
 **What actions should require a user to be signed in?**
 
@@ -235,13 +240,13 @@ For example:
 - Dark and futuristic
 
 **Which style would suit your application?**
-
+- Dark and futuristic or Warm and welcoming
 
 **What colors would you like to use?**
-
+- Until now, dark mixed with yellow are in my mind.
 
 **Are there any websites or applications that inspire you?**
-
+- Yes, GYMWOLF.
 
 You do not need to create a wireframe or choose exact colors yet.
 
@@ -269,11 +274,11 @@ You don't need to know how these services work yet. Keep in mind that some publi
 
 **Are there any additional features or APIs you would be interested in exploring?**
 
--
--
+- Recommendation feature such as recommending ready templates that includes a combination of workouts.
 
 **How would these features benefit your application's users?**
-
+- The recommendation feature would benefit especially the beginner users that will start their workouts,
+  as they don't have a background information about how to build a workout plan. 
 
 ## 9. Start Thinking About User Stories
 
@@ -293,6 +298,6 @@ Write three possible user stories for your application.
 
 If you are considering multiple user roles, remember to think about each type of user.
 
-1.
-2.
-3.
+1. As a user, I want to be able to signup and to login appropriatelly.
+2. As a user, I want to be able to see my created templates and create one.
+3. As a user, I want to be able to see my created workouts inside the templates and to create one.
